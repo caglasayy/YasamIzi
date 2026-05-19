@@ -1,0 +1,3 @@
+## 2024-05-24 - Flutter Web Accessibility & JS Fallback
+**Learning:** Flutter web applications mount into an almost empty index.html, meaning standard accessibility features like screen reader language targeting require explicit HTML attributes (`<html lang="tr">`) and `<noscript>` tags for fallback in `frontend/web/index.html`. Without these, screen readers may mispronounce text, and users without JS get a blank page.
+**Action:** Always add declarative `lang` attributes and user-friendly `<noscript>` fallback UI to the root `index.html` of Flutter web projects to ensure base-level accessibility and graceful degradation.
