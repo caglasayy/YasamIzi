@@ -1,0 +1,3 @@
+## 2024-10-24 - Flutter Web Accessibility Baseline
+**Learning:** Flutter Web applications mount into an empty `index.html` and handle rendering entirely via JavaScript. Because of this, screen readers lack language targeting if `<html lang="tr">` is missing, and users without JavaScript see a blank page without explanation, creating a critical dead-end for accessibility.
+**Action:** Always inject `<html lang="tr">` and a branded, styled `<noscript>` fallback in `index.html` for Flutter web projects to ensure screen readers use the correct pronunciation rules and users without JS receive actionable feedback.
