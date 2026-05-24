@@ -1,0 +1,3 @@
+## 2024-10-24 - Flutter Web Accessibility Baseline
+**Learning:** Flutter web applications mount into an almost empty `index.html`. Screen reader language targeting requires explicit HTML attributes (e.g., `<html lang="tr">`), and without JavaScript, the app shows a blank page without explanation.
+**Action:** Always add `<html lang="tr">` and a helpful `<noscript>` fallback directly to `web/index.html` for Flutter web projects to ensure accessibility and graceful degradation.
