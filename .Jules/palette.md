@@ -1,0 +1,3 @@
+## 2026-05-26 - Flutter Web App Accessibility & Fallbacks
+**Learning:** Flutter Web applications mount directly into an almost empty index.html, which natively lacks a screen reader language target and falls back to a blank page if JavaScript is disabled.
+**Action:** Always ensure the root `<html>` tag includes the appropriate `lang` attribute (e.g., `lang="tr"`) and add a `<noscript>` tag within the `<body>` to provide a meaningful fallback message for users without JavaScript.
