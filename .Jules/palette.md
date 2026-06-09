@@ -1,0 +1,3 @@
+## 2026-06-09 - Flutter Web HTML Shell Accessibility
+**Learning:** Flutter Web applications mount directly into an almost empty index.html, meaning standard accessibility features like screen reader language targeting require explicit HTML attributes (e.g., `<html lang="tr">`) and `<noscript>` tags for fallback in `frontend/web/index.html` are missing by default.
+**Action:** Always add `lang="tr"` to the `<html>` tag and a localized `<noscript>` fallback to the `<body>` of the Flutter web entry point to ensure screen readers use the correct pronunciation rules and users without JS get actionable feedback.
