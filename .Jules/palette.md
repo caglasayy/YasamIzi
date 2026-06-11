@@ -1,0 +1,3 @@
+## 2024-06-11 - Static Entry Point Accessibility for Flutter Web
+**Learning:** Flutter Web apps mount directly into `index.html`. Since the entire UI is rendered via JavaScript and Canvas/WebGL, screen readers won't know the document language unless `<html lang="tr">` is explicitly set in the static HTML file. Furthermore, if JS fails or is disabled, the user gets a blank page. A `<noscript>` tag is vital for basic accessibility fallback.
+**Action:** Always ensure the entry `index.html` has the correct `lang` attribute and a clear, styled `<noscript>` tag for any client-rendered single-page applications.
