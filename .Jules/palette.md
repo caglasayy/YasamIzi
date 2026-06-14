@@ -1,0 +1,3 @@
+## 2026-06-14 - Flutter Web Accessibility Baseline
+**Learning:** Flutter Web applications mount into an empty `index.html`, meaning screen readers fail to determine the document language if `lang` attribute is omitted. Additionally, users with disabled JavaScript face a silent failure without a `<noscript>` fallback.
+**Action:** Always ensure `<html lang="tr">` is set and a descriptive `<noscript>` tag is present in the root `index.html` for all Flutter Web projects to ensure baseline accessibility and graceful degradation.
