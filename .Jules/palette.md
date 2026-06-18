@@ -1,0 +1,3 @@
+## 2024-10-25 - Flutter Web Initial Accessibility Needs
+**Learning:** Flutter Web applications mount into an almost empty index.html, meaning standard accessibility features like screen reader language targeting (`lang="tr"`) and graceful degradation (`<noscript>`) must be manually added to the static HTML rather than handled within the Dart framework.
+**Action:** Always ensure the host `index.html` file includes `lang` attributes and `<noscript>` fallbacks for purely client-side rendered Flutter web apps to ensure they don't appear as blank pages or mispronounce text for screen readers.
