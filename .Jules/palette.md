@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessibility and Fallbacks in Flutter Web index.html
+**Learning:** Flutter Web applications mount directly into an almost empty index.html. Standard accessibility features like screen reader language targeting require explicit HTML attributes (e.g., `<html lang="tr">`). Furthermore, users with JavaScript disabled see a blank page without a clear `<noscript>` fallback explaining the requirement.
+**Action:** When working on Flutter Web applications, explicitly set the `lang` attribute on the `<html>` tag and include a `<noscript>` tag in the `<body>` to improve accessibility and user experience before the Flutter engine initializes.
