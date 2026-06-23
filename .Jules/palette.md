@@ -1,0 +1,3 @@
+## 2024-05-20 - [Screen Reader Language Targeting & JS Fallback]
+**Learning:** Flutter Web applications mount into an empty index.html, meaning standard accessibility features like screen reader language targeting and noscript fallbacks are completely missing by default. This causes screen readers to guess the language (often incorrectly for Turkish) and leaves users without JS staring at a blank screen.
+**Action:** Always add explicit HTML attributes (e.g., `<html lang="tr">`) and `<noscript>` tags for fallback in `frontend/web/index.html` for Flutter web projects.
