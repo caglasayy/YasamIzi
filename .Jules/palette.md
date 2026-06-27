@@ -1,0 +1,3 @@
+## 2026-06-27 - Add lang="tr" and noscript to Flutter web entrypoint
+**Learning:** Flutter web apps mount into an almost empty HTML shell, meaning standard accessibility features like screen reader language targeting require explicit HTML attributes (e.g., `lang="tr"`) and `<noscript>` tags for fallback in `frontend/web/index.html`.
+**Action:** Always ensure the base HTML file includes a `lang` attribute corresponding to the app's primary language and a styled `<noscript>` fallback using the brand design (Background #FDFDFD, Text #1E293B, Primary Color #00C853) to communicate clearly with users when JavaScript is disabled.
